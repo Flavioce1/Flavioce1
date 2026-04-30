@@ -1,28 +1,45 @@
 # Hi, I'm Flavien 👋
 
-I'm a self-taught developer transitioning into **AI/ML Engineering**. Currently building my foundations in computer science and data science through hands-on projects and coursework.
+Aspiring **AI / ML Engineer** — applying for the **MS in Artificial Intelligence at CU Boulder (2026 intake)**.
 
-## What I'm working on
+I'm building solid foundations in computer science, programming, and applied machine learning through certified coursework and hands-on projects.
 
-- **Harvard CS50x** — Learning C, algorithms, and computational thinking from the ground up
-- **Python for Everybody** — Completing the Coursera Specialization (web scraping, regex, data structures)
-- **Jedha Bootcamp** — Data Essentials certification: SQL, statistics, A/B testing, machine learning
-- **Next step:** Applying for a Master's in Artificial Intelligence
+---
 
-## Projects
+## 🎓 Certifications
 
-| Project | What it covers |
-|---------|---------------|
-| [Heart Disease Prediction](https://github.com/Flavioce1/Heart-Disease-Prediction) | ML pipeline with Logistic Regression, Random Forest & KNN — Jedha final project |
-| [CS50x Solutions](https://github.com/Flavioce1/CS50) | Problem sets in C: Luhn's algorithm, nested loops, input validation |
-| [Python for Everybody](https://github.com/Flavioce1/PY4E) | 20 exercises: file parsing, web scraping, regex, XML |
-| [Jedha Bootcamp](https://github.com/Flavioce1/Jedha-Bootcamp) | Statistical hypothesis testing: Z-tests, T-tests on real business cases |
+| Certification | Institution | Status |
+|---------------|-------------|--------|
+| [**CS50x — Introduction to Computer Science**](https://github.com/Flavioce1/CS50) | Harvard University | ✅ Completed (2026) |
+| [**Python for Everybody — Specialization**](https://github.com/Flavioce1/PY4E) | University of Michigan (Coursera) | ✅ Completed (2026) |
+| [**Data Essentials**](https://github.com/Flavioce1/Heart-Disease-Prediction) | Jedha Bootcamp | ✅ Completed (2026) |
+| **Jedha Fullstack Data Science** | Jedha Bootcamp | 🚀 Starting Oct 2026 |
+| **Jedha Lead — AI Engineering** | Jedha Bootcamp | 📅 Planned (after Fullstack) |
 
-## Tech stack
+---
 
-`Python` · `C` · `SQL` · `pandas` · `scikit-learn` · `matplotlib` · `statsmodels` · `BeautifulSoup` · `Git`
+## 🚀 Featured Projects
 
-## About me
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [**Heart Disease Prediction**](https://github.com/Flavioce1/Heart-Disease-Prediction) | End-to-end ML pipeline predicting cardiovascular disease from clinical data — Logistic Regression, Random Forest, KNN. Jedha final project. | `pandas` · `scikit-learn` · `matplotlib` |
+| [**CS50x — All Problem Sets**](https://github.com/Flavioce1/CS50) | All 10 weeks completed: Scratch, C, algorithms, memory, data structures, Python, SQL, web, Flask, final project. | `C` · `Python` · `SQL` · `Flask` |
+| [**Python for Everybody**](https://github.com/Flavioce1/PY4E) | Specialization solutions: file parsing, web scraping, regex, XML/JSON, SQLite, network APIs. | `Python` · `BeautifulSoup` · `SQLite` |
+| [**Jedha — Statistical Hypothesis Testing**](https://github.com/Flavioce1/Jedha-Bootcamp) | A/B testing case studies (Airbnb, Vinted, Swile, etc.) — Z-tests, T-tests on real business data. | `pandas` · `statsmodels` · `scipy` |
 
-Based in France. Currently learning every day and documenting my progress here.
-Feel free to explore my repos — feedback is always welcome.
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** `Python` · `C` · `SQL` · `JavaScript` · `HTML/CSS`
+**Data & ML:** `pandas` · `NumPy` · `scikit-learn` · `matplotlib` · `seaborn` · `statsmodels`
+**Web & Tools:** `Flask` · `SQLite` · `BeautifulSoup` · `Git` · `Jupyter`
+
+---
+
+## 🎯 Goal
+
+Earn an **MS in AI at CU Boulder**, then build production-grade machine learning systems.
+Currently learning every day and shipping projects to document the journey.
+
+📍 Based in France · 📫 [flavienhue3a@gmail.com](mailto:flavienhue3a@gmail.com)
