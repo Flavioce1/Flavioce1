@@ -84,8 +84,8 @@ I'm building solid foundations in computer science, programming, and applied mac
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Flavioce1&hide_border=true&theme=tokyonight" />
-  <img src="https://streak-stats.demolab.com?user=Flavioce1&hide_border=true&theme=default" alt="GitHub streak" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://flavien-streak.vercel.app/?user=Flavioce1&hide_border=true&theme=tokyonight" />
+  <img src="https://flavien-streak.vercel.app/?user=Flavioce1&hide_border=true&theme=default" alt="GitHub streak" height="165" />
 </picture>
 
 <br /><br />
