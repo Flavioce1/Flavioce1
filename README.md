@@ -65,18 +65,20 @@ I'm building solid foundations in computer science, programming, and applied mac
 
 <div align="center">
 
-<!-- Cartes servies par un miroir de github-readme-stats : l'instance officielle
-     (github-readme-stats.vercel.app) est régulièrement suspendue pour dépassement
-     de quota. Pour une URL stable, déployer sa propre instance sur Vercel
-     et remplacer le domaine ci-dessous. -->
+<!-- Cartes servies par mon instance perso de github-readme-stats
+     (fork Flavioce1/github-readme-stats déployé sur Vercel), et non par
+     l'instance publique du projet, régulièrement suspendue pour dépassement
+     de quota. Le token PAT_1 est configuré côté Vercel.
+     top-langs est pondéré 50/50 taille des fichiers / nombre de dépôts,
+     sans quoi les notebooks Jupyter écrasent tout le reste. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=default" alt="Flavien's GitHub stats" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-nine-gilt-80.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=tokyonight" />
+  <img src="https://github-readme-stats-nine-gilt-80.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=default" alt="Flavien's GitHub stats" height="165" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&hide_border=true&theme=tokyonight" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&hide_border=true&theme=default" alt="Top languages" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-nine-gilt-80.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&theme=tokyonight" />
+  <img src="https://github-readme-stats-nine-gilt-80.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&theme=default" alt="Top languages" height="165" />
 </picture>
 
 <br /><br />
