@@ -73,12 +73,12 @@ I'm building solid foundations in computer science, programming, and applied mac
      sans quoi les notebooks Jupyter écrasent tout le reste. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-nine-gilt-80.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img src="https://github-readme-stats-nine-gilt-80.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=default" alt="Flavien's GitHub stats" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://flavien-stats.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=tokyonight" />
+  <img src="https://flavien-stats.vercel.app/api?username=Flavioce1&show_icons=true&hide_border=true&theme=default" alt="Flavien's GitHub stats" height="165" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-nine-gilt-80.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&theme=tokyonight" />
-  <img src="https://github-readme-stats-nine-gilt-80.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&theme=default" alt="Top languages" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://flavien-stats.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&theme=tokyonight" />
+  <img src="https://flavien-stats.vercel.app/api/top-langs/?username=Flavioce1&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&theme=default" alt="Top languages" height="165" />
 </picture>
 
 <br /><br />
