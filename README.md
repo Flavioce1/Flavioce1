@@ -5,7 +5,7 @@ Aspiring **AI / ML Engineer** — applying for the **MS in Artificial Intelligen
 I'm building solid foundations in computer science, programming, and applied machine learning through certified coursework and hands-on projects.
 
 > [!NOTE]
-> **Currently:** finishing applied ML fundamentals · starting the Jedha Fullstack Data Science program in October 2026.
+> **Currently:** deepening applied machine learning through coursework and hands-on projects, while preparing my application for the 2026 intake.
 
 ---
 
@@ -15,19 +15,15 @@ I'm building solid foundations in computer science, programming, and applied mac
 flowchart LR
     A["CS50x<br/>Harvard"] --> B["Python for Everybody<br/>U. Michigan"]
     B --> C["Data Essentials<br/>Jedha"]
-    C --> D["Fullstack Data Science<br/>Oct 2026"]
-    D --> E["Lead — AI Engineering<br/>Jedha"]
-    E --> F(["MS in Artificial Intelligence<br/>CU Boulder"])
+    C --> F(["MS in Artificial Intelligence<br/>CU Boulder"])
 
     style A fill:#2da44e,stroke:#1a7f37,color:#fff
     style B fill:#2da44e,stroke:#1a7f37,color:#fff
     style C fill:#2da44e,stroke:#1a7f37,color:#fff
-    style D fill:#bf8700,stroke:#9a6700,color:#fff
-    style E fill:#57606a,stroke:#424a53,color:#fff
     style F fill:#0969da,stroke:#0550ae,color:#fff
 ```
 
-<sub>🟢 completed · 🟡 next · ⚪ planned · 🔵 goal</sub>
+<sub>🟢 completed · 🔵 goal</sub>
 
 ---
 
@@ -38,8 +34,6 @@ flowchart LR
 | [**CS50x — Introduction to Computer Science**](https://github.com/Flavioce1/CS50) | Harvard University | ✅ Completed (2026) |
 | [**Python for Everybody — Specialization**](https://github.com/Flavioce1/PY4E) | University of Michigan (Coursera) | ✅ Completed (2026) |
 | [**Data Essentials**](https://github.com/Flavioce1/Heart-Disease-Prediction) | Jedha Bootcamp | ✅ Completed (2026) |
-| **Jedha Fullstack Data Science** | Jedha Bootcamp | 🚀 Starting Oct 2026 |
-| **Jedha Lead — AI Engineering** | Jedha Bootcamp | 📅 Planned (after Fullstack) |
 
 ---
 
