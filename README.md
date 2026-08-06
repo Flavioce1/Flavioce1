@@ -47,10 +47,6 @@ An AI assistant for opticians: lens equivalences across manufacturers, workshop 
 End-to-end ML pipeline predicting cardiovascular disease from clinical data — Logistic Regression, Random Forest, KNN. Jedha final project.
 `pandas` `scikit-learn` `matplotlib`
 
-### [Aesthetic Unicode Dataset](https://github.com/Flavioce1/aesthetic-unicode-dataset)
-Open dataset of 2,038 Unicode characters, sequences and Japanese kaomoji with human-readable names and code points. JSON + CSV, zero dependencies.
-`Python` `JSON` `CSV`
-
 ### [CS50x — All Problem Sets](https://github.com/Flavioce1/CS50)
 All 10 weeks completed: Scratch, C, algorithms, memory, data structures, Python, SQL, web, Flask, final project.
 `C` `Python` `SQL` `Flask`
