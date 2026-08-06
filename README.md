@@ -41,7 +41,7 @@ flowchart LR
 
 ### [OptikIA](https://optikia.com) — live product 🌐
 An AI assistant for opticians: lens equivalences across manufacturers, workshop and fitting, measurements and regulation — all answered in natural language. Designed, built and shipped to production on my own.
-`TypeScript` `Next.js` `Vercel` · <sub>source code kept private</sub>
+`TypeScript` `Next.js` `Vercel`
 
 ### [Heart Disease Prediction](https://github.com/Flavioce1/Heart-Disease-Prediction)
 End-to-end ML pipeline predicting cardiovascular disease from clinical data — Logistic Regression, Random Forest, KNN. Jedha final project.
