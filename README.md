@@ -4,9 +4,6 @@ Aspiring **AI / ML Engineer** — applying for the **MS in Artificial Intelligen
 
 I'm building solid foundations in computer science, programming, and applied machine learning through certified coursework and hands-on projects.
 
-> [!NOTE]
-> **Currently:** deepening applied machine learning through coursework and hands-on projects, while preparing my application for the 2026 intake.
-
 ---
 
 ## 🗺️ The path
