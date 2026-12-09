@@ -1,6 +1,6 @@
 # Hi, I'm Flavien 👋
 
-Aspiring **AI / ML Engineer** — applying for the **MS in Artificial Intelligence at CU Boulder (2026 intake)**.
+Aspiring **AI / ML Engineer** — applying for the **MSc in Computer Science at CU Boulder (2026 intake)**.
 
 I'm building solid foundations in computer science, programming, and applied machine learning through certified coursework and hands-on projects.
 
@@ -77,7 +77,7 @@ A/B testing case studies (Airbnb, Vinted, Swile, etc.) — Z-tests, T-tests on r
 
 ## 🎯 Goal
 
-Earn an **MS in AI at CU Boulder**, then build production-grade machine learning systems.
+Earn an **MSc CS at CU Boulder**, then build production-grade machine learning systems.
 Currently learning every day and shipping projects to document the journey.
 
 > [!TIP]
