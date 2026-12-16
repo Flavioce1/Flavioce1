@@ -1,3 +1,2 @@
 - 👋 Hi, I'm Flavien
 - I'm an optician, studying for the online MS in Computer Science at CU Boulder
-- I'm building [Borduro](https://github.com/Flavioce1/borduro), an open-source race coach for indoor cycling
